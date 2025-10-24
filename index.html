@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  
+</head>
+<body>
+  <main class="container">
+    <article class="tarjeta">
+      <picture class="tarjeta__hero">
+        <source media="(min-width: 750px)" srcset="images/image-product-desktop.jpg">
+        <source media="(max-width: 749px)" srcset="images/image-product-mobile.jpg">
+        <img src="images/image-product-mobile.jpg" alt="image-product">
+      </picture>
+      <section class="tarjeta__info info">
+        <span class="info__producto">PERFUME</span>
+        <h1 class="info__titulo">
+          Gabrielle Essence Eau De Parfum
+        </h1>
+        <p class="info__descripcion">
+          A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+          Perfumer-Creator for the House of CHANEL.
+        </p>
+        <div class="info__precios">
+          <span class="info__precios-descuento">$149.99</span>
+          <span class="info__precios-original">$169.99</span>
+        </div>
+        <button class="info__button" type="button"><img src="images/icon-cart.svg" alt="icon-cart">Add to Cart</button>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
